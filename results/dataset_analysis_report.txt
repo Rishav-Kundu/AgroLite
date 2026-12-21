@@ -1,0 +1,103 @@
+AGRICULTURE DATASET ANALYSIS REPORT
+============================================================
+Dataset file: crop_fertilizer_recommendation_dataset.csv
+Total records: 2200
+Total columns: 13
+Duplicate rows: 0
+
+COLUMN INFORMATION
+------------------------------------------------------------
+N                        int64
+P                        int64
+K                        int64
+temperature            float64
+humidity               float64
+ph                     float64
+rainfall               float64
+label                   object
+fertilizer              object
+N_status                object
+P_status                object
+K_status                object
+recommendation_note     object
+
+MISSING VALUES
+------------------------------------------------------------
+N                      0
+P                      0
+K                      0
+temperature            0
+humidity               0
+ph                     0
+rainfall               0
+label                  0
+fertilizer             0
+N_status               0
+P_status               0
+K_status               0
+recommendation_note    0
+
+NUMERICAL STATISTICS
+------------------------------------------------------------
+              N         P         K  temperature  humidity        ph  rainfall
+count  2200.000  2200.000  2200.000     2200.000  2200.000  2200.000  2200.000
+mean     50.552    53.363    48.149       25.616    71.482     6.469   103.464
+std      36.917    32.986    50.648        5.064    22.264     0.774    54.958
+min       0.000     5.000     5.000        8.826    14.258     3.505    20.211
+25%      21.000    28.000    20.000       22.769    60.262     5.972    64.552
+50%      37.000    51.000    32.000       25.599    80.473     6.425    94.868
+75%      84.250    68.000    49.000       28.562    89.949     6.924   124.268
+max     140.000   145.000   205.000       43.675    99.982     9.935   298.560
+
+CROP DISTRIBUTION
+------------------------------------------------------------
+       crop  records
+      apple      100
+     banana      100
+  blackgram      100
+   chickpea      100
+    coconut      100
+     coffee      100
+     cotton      100
+     grapes      100
+       jute      100
+kidneybeans      100
+     lentil      100
+      maize      100
+      mango      100
+  mothbeans      100
+   mungbean      100
+  muskmelon      100
+     orange      100
+     papaya      100
+ pigeonpeas      100
+pomegranate      100
+       rice      100
+ watermelon      100
+
+FERTILIZER DISTRIBUTION
+------------------------------------------------------------
+                     fertilizer  records
+Urea (Nitrogen rich fertilizer)      914
+        Balanced NPK (10-26-26)      378
+     DAP (Diammonium Phosphate)      371
+        MOP (Muriate of Potash)      274
+        Balanced NPK (14-14-14)      263
+
+FERTILIZER AND NPK STATUS ANALYSIS
+------------------------------------------------------------
+Observed status combinations: 13
+Combinations mapped to one fertilizer: 13
+Combinations mapped to multiple fertilizers: 0
+Note: This describes patterns in this CSV. It does not establish how fertilizer labels were generated or whether they are agronomically valid.
+
+BASIC VALUE VALIDATION
+------------------------------------------------------------
+Negative nitrogen values: 0
+Negative phosphorus values: 0
+Negative potassium values: 0
+pH below 0: 0
+pH above 14: 0
+Humidity below 0: 0
+Humidity above 100: 0
+Note: These are basic range checks, not complete agricultural validation.

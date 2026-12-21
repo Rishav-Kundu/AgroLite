@@ -1,0 +1,2673 @@
+source_row_id,expected_crop,predicted_crop,exact_match,raw_output
+1,rice,chickpea,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+5,rice,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+23,rice,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+26,rice,rice,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""rice""}_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+30,rice,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+33,rice,,False,"NdrFc
+
+(iParam: 85, iParam: 37, iParam: 39, fParam: 24.527"
+34,rice,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+38,rice,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+52,rice,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+72,rice,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+74,rice,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+80,rice,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+84,rice,,False,"NdrFc
+
+(iParam: 67, iParam: 43, iParam: 39, fParam: 26.043"
+86,rice,,False,"NdrFc
+
+(iParam: 66, iParam: 60, iParam: 38, dParam: 22.085"
+91,rice,,False,"NdrFc
+
+(iParam: 93, iParam: 53, iParam: 38, fParam: 26.929"
+101,maize,,False,"NdrFc
+
+(iParam: 71, iParam: 54, iParam: 16, iParam: 22.613599"
+105,maize,maize,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+109,maize,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+129,maize,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+136,maize,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+137,maize,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+140,maize,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+146,maize,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+151,maize,maize,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+154,maize,maize,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+155,maize,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+163,maize,maize,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+178,maize,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+182,maize,maize,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+186,maize,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods"
+204,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+217,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+219,chickpea,rice,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""rice""}_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+221,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+222,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+228,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+235,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+237,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+238,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+248,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+269,chickpea,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+276,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+286,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+291,chickpea,chickpea,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+298,chickpea,,False,"NdrFc
+
+(iParam: 36, 56, 83, 18.89780215, 19"
+303,kidneybeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+306,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+309,kidneybeans,,False,"NdrFc
+
+(iParam: 17, iParam: 59, iParam: 17, fParam: 18.416"
+321,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+322,kidneybeans,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+324,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+333,kidneybeans,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+336,kidneybeans,lentil,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""lentil""}(iParam
+(iParam
+(iParam
+(iParam
+(iParam
+(iParam
+(iParam
+(iParam
+(iParam
+(iParam"
+355,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+356,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+362,kidneybeans,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+364,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+366,kidneybeans,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+375,kidneybeans,kidneybeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""kidneybeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+384,kidneybeans,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+404,pigeonpeas,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+408,pigeonpeas,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+409,pigeonpeas,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+414,pigeonpeas,,False,"NdrFc
+
+(iParam: 16, iParam: 80, iParam: 20, dParam: 31.240"
+422,pigeonpeas,,False,"NdrFc
+
+(iParam: 9, iParam: 76, iParam: 25, iParam: 28.8830214"
+432,pigeonpeas,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+444,pigeonpeas,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+449,pigeonpeas,,False,"NdrFc
+
+(iParam: 5, iParam: 62, iParam: 23, iParam: 27.9348279"
+450,pigeonpeas,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+460,pigeonpeas,,False,"NdrFc
+
+(iParam: 25, iParam: 64, iParam: 20, fParam: 33.151"
+462,pigeonpeas,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+472,pigeonpeas,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+476,pigeonpeas,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+488,pigeonpeas,orange,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+498,pigeonpeas,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+502,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+525,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+526,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+527,mothbeans,,False,"NdrFc
+
+(iParam: 8, 60, 18, 31.21629982, 46."
+529,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+531,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+536,mothbeans,,False,"NdrFc
+
+(iParam: 11, 45, 19, 28.70012137, 44"
+537,mothbeans,mothbeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mothbeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+545,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+551,mothbeans,mothbeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mothbeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+564,mothbeans,mothbeans,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mothbeans""}(iParam
+(iParam
+-wsj
+-wsj(iParam
+(iParam
+-wsj
+-wsj(iParam
+(iParam
+-wsj
+-wsj"
+565,mothbeans,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+571,mothbeans,,False,"NdrFc
+
+(iParam: 23, 58, 19, 24.17093241, 58"
+586,mothbeans,,False,"NdrFc
+
+(iParam: 11, 40, 23, 29.61253065, 63"
+600,mothbeans,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+607,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+615,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+617,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+618,mungbean,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+623,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+624,mungbean,,False,"NdrFc
+
+(iParam: 31, 37, 21, 27.23924995, 86"
+631,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+647,mungbean,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+648,mungbean,,False,"NdrFc
+
+(iParam: 35, iParam: 48, iParam: 15, dParam: 27.108"
+660,mungbean,,False,"NdrFc
+
+(iParam: 36, iParam: 38, iParam: 15, fParam: 28.363"
+685,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+688,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+697,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+698,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+699,mungbean,mungbean,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+702,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+711,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+716,blackgram,blackgram,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+732,blackgram,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+736,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+738,blackgram,blackgram,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+744,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+755,blackgram,blackgram,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+768,blackgram,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+769,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+770,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+790,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+796,blackgram,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+797,blackgram,,False,"NdrFc
+
+(iParam: 55, 77, 22, 31.4345059, 62."
+799,blackgram,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+815,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+817,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+825,lentil,,False,"NdrFc
+
+(iParam: 9, iParam: 60, iParam: 21, iParam: 29.9441386"
+826,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+830,lentil,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+832,lentil,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+835,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+837,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+838,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+839,lentil,,False,"NdrFc
+
+(iParam: 31, 58, 15, 28.31886863, 60"
+863,lentil,lentil,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""lentil""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+866,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+878,lentil,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+884,lentil,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+900,lentil,blackgram,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""blackgram""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+914,pomegranate,,False,"NdrFc
+
+(iParam: 4, iParam: 20, iParam: 41, iParam: 24.2660131"
+915,pomegranate,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+918,pomegranate,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+921,pomegranate,,False,"NdrFc
+
+(iParam: 9, iParam: 8, iParam: 40, iParam: 22.48720144"
+926,pomegranate,coconut,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+928,pomegranate,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+937,pomegranate,pomegranate,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+938,pomegranate,pomegranate,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+944,pomegranate,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+956,pomegranate,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+960,pomegranate,,False,"NdrFc
+
+(iParam: 3, iParam: 9, iParam: 45, iParam: 23.89162561"
+969,pomegranate,pomegranate,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+978,pomegranate,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+994,pomegranate,pomegranate,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+999,pomegranate,coconut,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1001,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1003,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1005,banana,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1015,banana,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1023,banana,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1035,banana,,False,"NdrFc
+
+(iParam: 94, iParam: 91, iParam: 51, dParam: 29.160"
+1037,banana,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1044,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1062,banana,,False,"NdrFc
+
+(iParam: 95, 74, 50, 25.90113128, 80"
+1065,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods
+_Podsuser
+_Pods
+
+_Podspredict the crop label for this agricultural dataset record.
+
+N: 1"
+1072,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1073,banana,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1096,banana,,False,"NdrFc
+
+(iParam: 108, iParam: 94, iParam: 47, fParam: 27.35"
+1097,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1098,banana,banana,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1103,mango,,False,"NdrFc
+
+(iParam: 21, iParam: 26, iParam: 27, iParam: 27.00315"
+1108,mango,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1116,mango,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1134,mango,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1150,mango,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1154,mango,,False,"NdrFc
+
+(iParam: 23, iParam: 23, iParam: 30, iParam: 32.821"
+1157,mango,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1167,mango,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods2019-07-08T1"
+1172,mango,mango,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+1185,mango,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1187,mango,mango,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+1188,mango,,False,"NdrFc
+
+(iParam: 22, 38, 31, 31.53356352, 53"
+1191,mango,,False,"NdrFc
+
+(iParam: 7, iParam: 31, iParam: 27, iParam: 31.3286368"
+1195,mango,mungbean,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mungbean""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1199,mango,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1203,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1205,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1206,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1211,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1217,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1221,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1223,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.Pod"
+1226,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.Pod"
+1249,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1253,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1263,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1277,grapes,,False,"NdrFc
+
+(iParam: 25, iParam: 129, iParam: 195, iParam: 17.9866"
+1289,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1296,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1299,grapes,apple,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+
+_Pods.PodSocks_Pods.Pods"
+1305,watermelon,chickpea,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""chickpea""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1315,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1319,watermelon,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}	NdrFc
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_Pods"
+1323,watermelon,,False,"NdrFc
+
+(iParam: 120, iParam: 19, iParam: 49, iParam: 25.79448"
+1343,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods2019-06-18T1"
+1344,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods2019-06-18T1"
+1347,watermelon,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+1348,watermelon,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1368,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1370,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1380,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods2019-06-18T1"
+1382,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1392,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1393,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1400,watermelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1406,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1411,muskmelon,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1420,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1425,muskmelon,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1446,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1447,muskmelon,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1461,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1463,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1471,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1472,muskmelon,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1474,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1480,muskmelon,,False,"NdrFc
+
+(iParam: 115, iParam: 18, iParam: 53, fParam: 29.17"
+1486,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1488,muskmelon,banana,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""banana""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1500,muskmelon,muskmelon,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1515,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.PodSocks
+_Pods.Pod"
+1521,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1524,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1530,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1538,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1542,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods"
+1552,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods"
+1553,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1559,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1561,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1564,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods"
+1572,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1575,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1580,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods
+_Pods
+
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1588,apple,apple,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""apple""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods"
+1602,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}	NdrFc
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress"
+1617,orange,,False,"NdrFc
+
+(iParam: 31, 8, 7, 34.51465139, 93.6"
+1623,orange,,False,"NdrFc
+
+(iParam: 8, iParam: 7, iParam: 10, iParam: 28.2620488,"
+1628,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}	NdrFc
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress
+_PodsInProgress"
+1630,orange,,False,"NdrFc
+
+(iParam: 5, iParam: 18, iParam: 14, iParam: 33.10569"
+1631,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1639,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1642,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1646,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1658,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1660,orange,mothbeans,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mothbeans""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1666,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1671,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1678,orange,orange,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""orange""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1691,orange,coconut,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1708,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1715,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1718,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1735,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1750,papaya,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1760,papaya,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1761,papaya,,False,"NdrFc
+
+(iParam: 49, 55, 51, 24.87212063, 93"
+1764,papaya,,False,"NdrFc
+
+(iParam: 70, 65, 52, 30.42012134, 93"
+1772,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1779,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1780,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1783,papaya,,False,"NdrFc
+
+(iParam: 48, 62, 47, 25.34756111, 93"
+1785,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1786,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1799,papaya,papaya,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1805,coconut,pomegranate,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1809,coconut,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1813,coconut,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1816,coconut,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1817,coconut,coconut,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1823,coconut,,False,"NdrFc
+
+(iParam: 1, 8, 26, 27.5136304, 94.18"
+1834,coconut,muskmelon,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""muskmelon""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1847,coconut,pomegranate,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1852,coconut,,False,"NdrFc
+
+(iParam: 18, iParam: 19, iParam: 29, dParam: 27.593"
+1853,coconut,,False,"NdrFc
+
+(iParam: 7, iParam: 21, iParam: 35, iParam: 25.7601166"
+1855,coconut,coconut,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1858,coconut,coconut,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1860,coconut,pomegranate,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1863,coconut,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1886,coconut,coconut,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coconut""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1903,cotton,cotton,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""cotton""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1920,cotton,cotton,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""cotton""}_Pods.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType.SizeType"
+1925,cotton,cotton,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""cotton""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1931,cotton,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1936,cotton,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1958,cotton,,False,"NdrFc
+
+(iParam: 129, iParam: 47, iParam: 20, fParam: 24.41"
+1961,cotton,,False,"NdrFc
+
+(iParam: 131, iParam: 60, iParam: 17, fParam: 25.32"
+1962,cotton,pomegranate,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pomegranate""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1967,cotton,,False,"NdrFc
+
+(iParam: 127, iParam: 53, iParam: 24, fParam: 22.21"
+1972,cotton,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1974,cotton,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods
+
+_Pods"
+1985,cotton,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1988,cotton,cotton,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""cotton""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+1989,cotton,papaya,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""papaya""}_Pods
+_Pods
+
+_Pods
+_Pods
+
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods
+_Pods"
+1996,cotton,coffee,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2001,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2008,jute,,False,"NdrFc
+
+(iParam: 70, iParam: 43, iParam: 40, iParam: 24.355641"
+2016,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2019,jute,,False,"NdrFc
+
+(iParam: 82, 35, 44, 26.96656378, 78"
+2023,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2027,jute,rice,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""rice""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2043,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2050,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2051,jute,,False,"NdrFc
+
+(iParam: 75, 56, 44, 25.2746335, 73."
+2055,jute,,False,"NdrFc
+
+(iParam: 88, iParam: 50, iParam: 40, fParam: 25.632"
+2078,jute,jute,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2079,jute,,False,"NdrFc
+
+(iParam: 71, 56, 37, 23.18866654, 86"
+2080,jute,rice,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""rice""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2087,jute,pigeonpeas,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""pigeonpeas""}	NdrFc
+_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2091,jute,,False,"NdrFc
+
+(iParam: 80, iParam: 43, iParam: 43, iParam: 23.787560"
+2108,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods
+_Podsuser
+_Pods
+
+_Pods
+
+_Pods2019-06-18T1"
+2112,coffee,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+2123,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2124,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2126,coffee,maize,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""maize""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2134,coffee,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+2146,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2158,coffee,,False,"NdrFc
+
+(iParam: 115, iParam: 31, iParam: 30, iParam: 24.22984"
+2162,coffee,,False,"NdrFc
+
+(iParam: 87, 28, 35, 26.5602777, 57."
+2164,coffee,mango,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""mango""}_Pods-chief
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief
+
+_Pods-chief"
+2174,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}	NdrFc
+_Pods
+_PodsERSHEY_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2187,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2190,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2194,coffee,jute,False,"NdrFc
+
+	NdrFc
+
+{""crop"": ""jute""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"
+2195,coffee,coffee,True,"NdrFc
+
+	NdrFc
+
+{""crop"": ""coffee""}_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods_Pods"

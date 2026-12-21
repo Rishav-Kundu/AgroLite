@@ -1,0 +1,29 @@
+AGRICULTURE GEN AI SFT DATA MANIFEST
+=======================================================
+
+Training examples:
+1540
+
+Validation examples:
+330
+
+Crop categories:
+22
+
+Training-validation overlap:
+None
+
+Training output:
+C:\Users\User\Desktop\Agriculture_GenAI_Research\datasets\processed\crop_train_sft.jsonl
+
+Validation output:
+C:\Users\User\Desktop\Agriculture_GenAI_Research\datasets\processed\crop_validation_sft.jsonl
+
+Format: Conversational JSONL
+Task: Dataset crop-label prediction
+Target: Crop label
+
+IMPORTANT:
+These records represent dataset labels, not independently
+verified agricultural recommendations.
+The independent test dataset was not converted.

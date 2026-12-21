@@ -1,0 +1,13 @@
+AGRICULTURAL SFT VERIFICATION REPORT
+==================================================
+Training examples: 1540
+Validation examples: 330
+Training categories: 22
+Validation categories: 22
+Training-validation overlap: 0
+Tokenizer: Qwen/Qwen3-4B-Base
+Sample token count: 287
+
+VERIFICATION ERRORS:
+None
+All checks passed.

@@ -1,0 +1,20 @@
+{
+    "experiment": "Crop recommendation QLoRA",
+    "base_model": "Qwen/Qwen3-4B-Base",
+    "training_examples": 1540,
+    "validation_examples": 330,
+    "test_examples_used": 0,
+    "epochs": 1,
+    "sequence_limit": 384,
+    "learning_rate": 0.0001,
+    "lora_rank": 4,
+    "lora_alpha": 8,
+    "gradient_accumulation": 4,
+    "baseline_validation_accuracy": 0.0,
+    "fine_tuned_validation_accuracy": 0.36666666666666664,
+    "baseline_correct": 0,
+    "fine_tuned_correct": 121,
+    "peak_training_gpu_memory_gb": 4.064107418060303,
+    "training_time_seconds": 2922.112107399851,
+    "final_adapter": "models/crop_qlora_v1\\final_adapter"
+}

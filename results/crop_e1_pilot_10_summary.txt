@@ -1,0 +1,19 @@
+E1 - CROP RECOMMENDATION PILOT REPORT
+=======================================================
+Model: qwen3:4b
+Prompt version: E1-PROMPT-001
+Sample size: 10
+Valid predictions: 10
+Failed predictions: 0
+
+Top-1 accuracy: 0.00%
+Top-3 accuracy: 10.00%
+Average response time: 6.537 seconds
+
+NOTE:
+This is a 10-record pilot, not a final benchmark.
+The reference labels are dataset labels, not independently
+verified agronomic ground truth.
+The test dataset has not been used.
+
+Results CSV: C:\Users\User\Desktop\Agriculture_GenAI_Research\results\crop_e1_pilot_10_qwen3_4b.csv

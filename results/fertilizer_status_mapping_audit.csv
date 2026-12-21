@@ -1,0 +1,14 @@
+N_status,P_status,K_status,distinct_fertilizer_labels,fertilizer_labels,records
+High,Low,Low,1,DAP (Diammonium Phosphate),72
+High,Low,Normal,1,DAP (Diammonium Phosphate),96
+High,Normal,Low,1,MOP (Muriate of Potash),76
+High,Normal,Normal,1,Balanced NPK (14-14-14),50
+Low,High,High,1,Urea (Nitrogen rich fertilizer),200
+Low,Low,Low,1,Balanced NPK (10-26-26),378
+Low,Low,Normal,1,Urea (Nitrogen rich fertilizer),59
+Low,Normal,Low,1,Urea (Nitrogen rich fertilizer),532
+Low,Normal,Normal,1,Urea (Nitrogen rich fertilizer),123
+Normal,Low,Low,1,DAP (Diammonium Phosphate),79
+Normal,Low,Normal,1,DAP (Diammonium Phosphate),124
+Normal,Normal,Low,1,MOP (Muriate of Potash),198
+Normal,Normal,Normal,1,Balanced NPK (14-14-14),213

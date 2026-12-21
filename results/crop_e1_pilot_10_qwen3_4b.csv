@@ -1,0 +1,171 @@
+experiment,prompt_version,model,source_row_id,reference_crop,N,P,K,temperature,humidity,ph,rainfall,predicted_top1,predicted_top2,predicted_top3,top1_correct,top3_correct,reason_top1,reason_top2,reason_top3,limitations,latency_seconds,prompt_tokens,completion_tokens,completion_reason,thinking_field_present,raw_response,error
+E1,E1-PROMPT-001,qwen3:4b,72,rice,67,45,38,22.72791041,82.17068809999998,7.300410836,260.8875056,mango,papaya,rice,False,True,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 7.3 is within the optimal range for mango (6.0-7.5), and the high humidity (82%) supports its growth. The N, P, K levels provided are generally suitable for mango, which prefers balanced nutrition.","Papaya prefers warm, humid conditions with high rainfall and well-drained soils. The pH of 7..3 is acceptable for papaya (6.0-7.5), and the high humidity (82%) aligns with its growth requirements. The N, P, K levels are within the typical range for papaya, which benefits from moderate to high nutrient availability.","Rice requires high water availability and can tolerate a wider pH range (up to 8.5), but the provided pH of 7.3 is slightly high for optimal rice growth (ideal pH 5.5-7.0). The high humidity (82%) and rainfall (260.89 mm) may support rice, but the soil pH is a limiting factor for this crop.","The rainfall measurement period is not specified, so the actual water requirements for crops like rice may not be fully assessed. The N, P, K units are not provided, making it difficult to compare nutrient levels against specific crop needs. The pH value (7.3) is slightly high for rice, which prefers lower pH soils, but the exact tolerance range for rice varies by variety and local conditions.",10.78,363,382,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 7.3 is within the optimal range for mango (6.0-7.5), and the high humidity (82%) supports its growth. The N, P, K levels provided are generally suitable for mango, which prefers balanced nutrition.""
+    },
+    {
+      ""crop"": ""papaya"",
+      ""reason"": ""Papaya prefers warm, humid conditions with high rainfall and well-drained soils. The pH of 7..3 is acceptable for papaya (6.0-7.5), and the high humidity (82%) aligns with its growth requirements. The N, P, K levels are within the typical range for papaya, which benefits from moderate to high nutrient availability.""
+    },
+    {
+      ""crop"": ""rice"",
+      ""reason"": ""Rice requires high water availability and can tolerate a wider pH range (up to 8.5), but the provided pH of 7.3 is slightly high for optimal rice growth (ideal pH 5.5-7.0). The high humidity (82%) and rainfall (260.89 mm) may support rice, but the soil pH is a limiting factor for this crop.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the actual water requirements for crops like rice may not be fully assessed. The N, P, K units are not provided, making it difficult to compare nutrient levels against specific crop needs. The pH value (7.3) is slightly high for rice, which prefers lower pH soils, but the exact tolerance range for rice varies by variety and local conditions.""
+  }",
+E1,E1-PROMPT-001,qwen3:4b,1098,banana,110,71,54,28.67208915,82.20793613,5.725418961,94.37987496,mango,papaya,rice,False,False,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 5.7 is slightly acidic, which is suitable for mango growth.","Papaya prefers warm, humid conditions and well-drained soils. The pH of 5.7 is within the optimal range for papaya, which typically grows in tropical climates.","Rice requires high water availability and can tolerate a range of pH levels, but the given pH of 5.7 is slightly acidic and may limit rice growth in some regions. However, rice is often grown in areas with high rainfall, which aligns with the provided rainfall value.","The rainfall measurement period is not specified, so the suitability for rice may be affected. The pH value is slightly acidic, which could impact crop performance. The nutrient levels (N, P, K) are provided without units, making it difficult to assess their exact impact on crop suitability.",4.588,358,255,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 5.7 is slightly acidic, which is suitable for mango growth.""
+    },
+    {
+      ""crop"": ""papaya"",
+      ""reason"": ""Papaya prefers warm, humid conditions and well-drained soils. The pH of 5.7 is within the optimal range for papaya, which typically grows in tropical climates.""
+    },
+    {
+      ""crop"": ""rice"",
+      ""reason"": ""Rice requires high water availability and can tolerate a range of pH levels, but the given pH of 5.7 is slightly acidic and may limit rice growth in some regions. However, rice is often grown in areas with high rainfall, which aligns with the provided rainfall value.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the suitability for rice may be affected. The pH value is slightly acidic, which could impact crop performance. The nutrient levels (N, P, K) are provided without units, making it difficult to assess their exact impact on crop suitability.""
+}",
+E1,E1-PROMPT-001,qwen3:4b,926,pomegranate,0,17,42,23.20242586,91.19442671,6.8598408210000015,109.0946323,mango,pigeonpeas,chickpea,False,False,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The high pH (6.86) is suitable for mango, which prefers slightly acidic to neutral soils. The temperature (23.2°C) is within the optimal range for mango growth.","Pigeonpeas tolerate higher pH levels (up to 7.5) and require moderate rainfall. The given pH (6.6) is within the acceptable range for pigeonpeas, which also benefit from warm temperatures (23.2°C).","Chickpeas prefer slightly alkaline soils (pH 6.5-8.0) and moderate rainfall. The pH (6.86) and temperature (23.2°C) align with chickpea requirements, though the low nitrogen (N: 0) may limit growth.","The N, P, K values are not in standard units; rainfall is not specified for a period; soil texture and depth are not provided; the candidate list may not cover all possible crops for the given conditions.",5.227,363,290,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The high pH (6.86) is suitable for mango, which prefers slightly acidic to neutral soils. The temperature (23.2°C) is within the optimal range for mango growth.""
+    },
+    {
+      ""crop"": ""pigeonpeas"",
+      ""reason"": ""Pigeonpeas tolerate higher pH levels (up to 7.5) and require moderate rainfall. The given pH (6.6) is within the acceptable range for pigeonpeas, which also benefit from warm temperatures (23.2°C).""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpeas prefer slightly alkaline soils (pH 6.5-8.0) and moderate rainfall. The pH (6.86) and temperature (23.2°C) align with chickpea requirements, though the low nitrogen (N: 0) may limit growth.""
+    }
+  ],
+  ""limitations"": ""The N, P, K values are not in standard units; rainfall is not specified for a period; soil texture and depth are not provided; the candidate list may not cover all possible crops for the given conditions.""
+}",
+E1,E1-PROMPT-001,qwen3:4b,306,kidneybeans,26,65,22,17.84806561,18.77621951,5.9499490810000015,143.09841709999995,mungbean,chickpea,lentil,False,False,"Mungbean thrives in slightly acidic soils (pH 5.5-6.5) and requires moderate nitrogen, phosphorus, and potassium. The soil pH of 5.95 is within its optimal range, and the N, P, K values (26, 65, 22) align with its nutrient needs.","Chickpea prefers slightly acidic to neutral soils (pH 6.0-7.5) but can tolerate lower pH levels. The soil pH of 5.95 is slightly below its ideal range, but the moderate N, P, K levels (26, .65, 22) support its growth in this context.","Lentil grows well in slightly acidic soils (pH 5.5-6.8) and has moderate nutrient requirements. The soil pH of 5.95 is suitable, and the N, P, K values (26, 65, 22) match its needs for optimal growth.",Soil pH and nutrient values are provided without units; rainfall measurement period is unspecified; temperature and humidity values may not reflect seasonal conditions; crop suitability depends on local climate and soil depth.,5.653,371,322,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mungbean"",
+      ""reason"": ""Mungbean thrives in slightly acidic soils (pH 5.5-6.5) and requires moderate nitrogen, phosphorus, and potassium. The soil pH of 5.95 is within its optimal range, and the N, P, K values (26, 65, 22) align with its nutrient needs.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpea prefers slightly acidic to neutral soils (pH 6.0-7.5) but can tolerate lower pH levels. The soil pH of 5.95 is slightly below its ideal range, but the moderate N, P, K levels (26, .65, 22) support its growth in this context.""
+    },
+    {
+      ""crop"": ""lentil"",
+      ""reason"": ""Lentil grows well in slightly acidic soils (pH 5.5-6.8) and has moderate nutrient requirements. The soil pH of 5.95 is suitable, and the N, P, K values (26, 65, 22) match its needs for optimal growth.""
+    }
+  ],
+  ""limitations"": ""Soil pH and nutrient values are provided without units; rainfall measurement period is unspecified; temperature and humidity values may not reflect seasonal conditions; crop suitability depends on local climate and soil depth.""
+  }",
+E1,E1-PROMPT-001,qwen3:4b,623,mungbean,28,45,23,29.65021184,80.29868321,6.489259136,56.76278363,maize,pigeonpeas,chickpea,False,False,"Maize generally requires moderate to high nitrogen, phosphorus, and potassium levels, which align with the provided N (28), P (45), K (2:23) values. The temperature (29.65°C) is within the optimal range for maize growth, and the humidity (80.3%) is suitable for its development.","Pigeonpeas benefit from moderate nitrogen levels and can tolerate a range of phosphorus and potassium. The provided N (28) is within acceptable limits, and the pH (6.49) is slightly acidic but suitable for pigeonpeas, which prefer a pH between 5.5 and 7.5.","Chickpeas require moderate nitrogen and phosphorus, with potassium being less critical. The N (28) and P (45) values are within the typical range for chickpeas, and the pH (6.49) is suitable for their growth.","The rainfall measurement period is not specified, which could affect water requirements. The units for N, P, K are not provided, so the values may not be directly comparable to standard agricultural practices. The temperature and humidity values are given but their impact on crop suitability depends on the specific growth stage and local climate conditions.",5.73,357,331,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""maize"",
+      ""reason"": ""Maize generally requires moderate to high nitrogen, phosphorus, and potassium levels, which align with the provided N (28), P (45), K (2:23) values. The temperature (29.65°C) is within the optimal range for maize growth, and the humidity (80.3%) is suitable for its development.""
+    },
+    {
+      ""crop"": ""pigeonpeas"",
+      ""reason"": ""Pigeonpeas benefit from moderate nitrogen levels and can tolerate a range of phosphorus and potassium. The provided N (28) is within acceptable limits, and the pH (6.49) is slightly acidic but suitable for pigeonpeas, which prefer a pH between 5.5 and 7.5.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpeas require moderate nitrogen and phosphorus, with potassium being less critical. The N (28) and P (45) values are within the typical range for chickpeas, and the pH (6.49) is suitable for their growth.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, which could affect water requirements. The units for N, P, K are not provided, so the values may not be directly comparable to standard agricultural practices. The temperature and humidity values are given but their impact on crop suitability depends on the specific growth stage and local climate conditions.""
+}",
+E1,E1-PROMPT-001,qwen3:4b,688,mungbean,19,39,17,29.2808618,81.8009244,6.890156495,44.47427436,mango,pigeonpeas,chickpea,False,False,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.89 is within the optimal range for mango (5.5-7.0), and the N:P:K ratio (19:39:17) aligns with mango's nutrient needs.","Pigeonpeas prefer slightly acidic to neutral soils (pH 5.5-7.5) and benefit from moderate rainfall. The N:P:K ratio (19:39:17) is suitable for pigeonpeas, which require higher phosphorus for growth.","Chickpeas grow best in warm temperatures and well-drained soils with pH between 6.5-7.5. The N:P:K ratio (19:39:17) is appropriate, though chickpeas are more sensitive to high humidity than some other crops.","The rainfall measurement period is not specified, so the actual impact on crop suitability is unclear. The N, P, K units are not provided, making it impossible to assess if the values are within typical ranges. Soil texture and organic matter content are not included in the input, which could affect crop suitability.",5.629,355,320,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.89 is within the optimal range for mango (5.5-7.0), and the N:P:K ratio (19:39:17) aligns with mango's nutrient needs.""
+    },
+    {
+      ""crop"": ""pigeonpeas"",
+      ""reason"": ""Pigeonpeas prefer slightly acidic to neutral soils (pH 5.5-7.5) and benefit from moderate rainfall. The N:P:K ratio (19:39:17) is suitable for pigeonpeas, which require higher phosphorus for growth.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpeas grow best in warm temperatures and well-drained soils with pH between 6.5-7.5. The N:P:K ratio (19:39:17) is appropriate, though chickpeas are more sensitive to high humidity than some other crops.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the actual impact on crop suitability is unclear. The N, P, K units are not provided, making it impossible to assess if the values are within typical ranges. Soil texture and organic matter content are not included in the input, which could affect crop suitability.""
+}",
+E1,E1-PROMPT-001,qwen3:4b,551,mothbeans,3,58,21,25.36140526,46.82652785,9.160691747,55.60523179,mango,pigeonpeas,chickpea,False,False,"Mango thrives in warm, humid climates with moderate pH (6.0-7.0), but this soil has high pH (9.16), which may require soil amendment. However, mango is adaptable to higher pH than many crops and the temperature (25.36°C) is suitable for growth.","Pigeonpeas prefer slightly acidic to neutral soils (pH 5.5-7.0) but can tolerate higher pH up to 8.0. The high pH (9.16) is a challenge, but pigeonpeas are known for resilience in such conditions and the temperature (25.36°C) is within their optimal range.","Chickpeas prefer well-drained soils with pH between 6.0-7.5. The high pH (9.16) is a significant limitation, but chickpeas can still grow in alkaline soils with proper management. The temperature (25.36°C) is suitable for chickpea growth.","High soil pH (9.16) is a major constraint for most crops. The rainfall value (55.605) lacks units, making it difficult to assess water requirements. Temperature and humidity values are provided but without context on measurement period or units. Nutrient levels (N, P, K) are given without units, so their actual impact on crop suitability is unclear.",6.265,356,362,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate pH (6.0-7.0), but this soil has high pH (9.16), which may require soil amendment. However, mango is adaptable to higher pH than many crops and the temperature (25.36°C) is suitable for growth.""
+    },
+    {
+      ""crop"": ""pigeonpeas"",
+      ""reason"": ""Pigeonpeas prefer slightly acidic to neutral soils (pH 5.5-7.0) but can tolerate higher pH up to 8.0. The high pH (9.16) is a challenge, but pigeonpeas are known for resilience in such conditions and the temperature (25.36°C) is within their optimal range.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpeas prefer well-drained soils with pH between 6.0-7.5. The high pH (9.16) is a significant limitation, but chickpeas can still grow in alkaline soils with proper management. The temperature (25.36°C) is suitable for chickpea growth.""
+    }
+  ],
+  ""limitations"": ""High soil pH (9.16) is a major constraint for most crops. The rainfall value (55.605) lacks units, making it difficult to assess water requirements. Temperature and humidity values are provided but without context on measurement period or units. Nutrient levels (N, P, K) are given without units, so their actual impact on crop suitability is unclear.""
+  }",
+E1,E1-PROMPT-001,qwen3:4b,2079,jute,71,56,37,23.18866654,86.20899734,6.491506245,176.103677,mango,papaya,chickpea,False,False,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.49 is within the optimal range for mango (5.5-7.0), and the high humidity (86.2%) supports its growth. The N, P, K levels provided (71, 56, 37) are generally suitable for mango, which prefers moderate to high nitrogen and phosphorus.","Papaya prefers warm, humid conditions with high rainfall and well-drained soils. The pH of 6..49 is acceptable for papaya (5.5-7.0), and the high humidity (86.2%) aligns with its growth requirements. The N, P, K levels (71, 56, 37) are within the typical range for papaya, which benefits from moderate nitrogen and phosphorus.","Chickpea is a drought-tolerant legume that grows well in moderate rainfall and well-drained soils. The pH of 6.49 is within the acceptable range for chickpea (6.0-7.5), and the high humidity (86.2%) may be slightly challenging but manageable. The N, P, K levels (71, 56, 37) are suitable for chickpea, which requires moderate nitrogen and phosphorus but can fix atmospheric nitrogen.","The rainfall measurement period is not specified, so the actual impact on crop suitability is unclear. The N, P, K units are not provided, making it difficult to assess if the values are within the optimal range for each crop. The temperature and humidity values are given but their long-term effects on crop growth are not fully understood.",7.477,356,430,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.49 is within the optimal range for mango (5.5-7.0), and the high humidity (86.2%) supports its growth. The N, P, K levels provided (71, 56, 37) are generally suitable for mango, which prefers moderate to high nitrogen and phosphorus.""
+    },
+    {
+      ""crop"": ""papaya"",
+      ""reason"": ""Papaya prefers warm, humid conditions with high rainfall and well-drained soils. The pH of 6..49 is acceptable for papaya (5.5-7.0), and the high humidity (86.2%) aligns with its growth requirements. The N, P, K levels (71, 56, 37) are within the typical range for papaya, which benefits from moderate nitrogen and phosphorus.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpea is a drought-tolerant legume that grows well in moderate rainfall and well-drained soils. The pH of 6.49 is within the acceptable range for chickpea (6.0-7.5), and the high humidity (86.2%) may be slightly challenging but manageable. The N, P, K levels (71, 56, 37) are suitable for chickpea, which requires moderate nitrogen and phosphorus but can fix atmospheric nitrogen.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the actual impact on crop suitability is unclear. The N, P, K units are not provided, making it difficult to assess if the values are within the optimal range for each crop. The temperature and humidity values are given but their long-term effects on crop growth are not fully understood.""
+  }",
+E1,E1-PROMPT-001,qwen3:4b,2112,coffee,85,33,25,26.20811417,52.50987966,6.910823945,189.0944824,maize,pigeonpeas,chickpea,False,False,"Maize generally requires moderate to high nitrogen, phosphorus, and potassium levels, which align with the provided N (85), P (33), K (2:25) values. The temperature (26.2°C) is within the optimal range for maize growth, and the pH (6.91) is slightly acidic but still suitable for maize.","Pigeonpeas are known to tolerate a wider range of soil pH (up to 8.5) and can utilize moderate levels of nitrogen and phosphorus. The provided pH (6.91) is within their tolerance range, and the rainfall (189.09 mm) is adequate for their growth without excessive waterlogging.","Chickpeas prefer slightly alkaline to neutral soils (pH 6.5-8.0) and require moderate nitrogen and phosphorus. The pH (6.91) is suitable, and the rainfall (189.09 mm) is within the typical range for chickpea cultivation, though the potassium level (25) is relatively low for optimal growth.","The rainfall measurement period is not specified, so the actual water requirements may vary. The units for N, P, K are not provided, making it difficult to assess if the values are within optimal ranges. The temperature and humidity values are given but their long-term impact on crop growth is not fully understood.",6.28,357,361,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""maize"",
+      ""reason"": ""Maize generally requires moderate to high nitrogen, phosphorus, and potassium levels, which align with the provided N (85), P (33), K (2:25) values. The temperature (26.2°C) is within the optimal range for maize growth, and the pH (6.91) is slightly acidic but still suitable for maize.""
+    },
+    {
+      ""crop"": ""pigeonpeas"",
+      ""reason"": ""Pigeonpeas are known to tolerate a wider range of soil pH (up to 8.5) and can utilize moderate levels of nitrogen and phosphorus. The provided pH (6.91) is within their tolerance range, and the rainfall (189.09 mm) is adequate for their growth without excessive waterlogging.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpeas prefer slightly alkaline to neutral soils (pH 6.5-8.0) and require moderate nitrogen and phosphorus. The pH (6.91) is suitable, and the rainfall (189.09 mm) is within the typical range for chickpea cultivation, though the potassium level (25) is relatively low for optimal growth.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the actual water requirements may vary. The units for N, P, K are not provided, making it difficult to assess if the values are within optimal ranges. The temperature and humidity values are given but their long-term impact on crop growth is not fully understood.""
+  }",
+E1,E1-PROMPT-001,qwen3:4b,1472,muskmelon,120,25,50,28.05457761,94.81637388,6.327210469,21.84869328,mango,papaya,chickpea,False,False,"Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.3 is within the optimal range for mango (5.5-7.0), and the high humidity (94.8%) supports its growth. The N, P, K levels provided (120, 25, 50) align with mango's moderate nutrient needs.","Papaya prefers warm, humid conditions with high rainfall and slightly acidic to neutral soils. The pH of 6.3 is suitable for papaya (pH 5.5-7.. The high humidity (94.8%) and moderate rainfall (21.8 mm) match papaya's requirements. The N, P, K levels (120, 25, 50) are within acceptable ranges for papaya growth.","Chickpea grows well in warm climates with moderate rainfall and well-drained soils. The pH of 6.3 is within the optimal range for chickpea (pH 6.0-7.5). The high humidity (94.8%) and moderate rainfall (21.8 mm) support chickpea cultivation. The N, P, K levels (120, 25, 50) are suitable for chickpea's nutrient requirements.","The rainfall measurement period is not specified, so the value (21.84869328) may represent a different time frame than typical agricultural practices. The N, P, K units are not provided, so the values (120, 25, 50) cannot be directly compared to standard nutrient thresholds. The temperature and humidity values are given but their implications for crop suitability are not fully quantified without context.",7.741,358,444,stop,False,"{
+  ""recommendations"": [
+    {
+      ""crop"": ""mango"",
+      ""reason"": ""Mango thrives in warm, humid climates with moderate rainfall and well-drained soils. The pH of 6.3 is within the optimal range for mango (5.5-7.0), and the high humidity (94.8%) supports its growth. The N, P, K levels provided (120, 25, 50) align with mango's moderate nutrient needs.""
+    },
+    {
+      ""crop"": ""papaya"",
+      ""reason"": ""Papaya prefers warm, humid conditions with high rainfall and slightly acidic to neutral soils. The pH of 6.3 is suitable for papaya (pH 5.5-7.. The high humidity (94.8%) and moderate rainfall (21.8 mm) match papaya's requirements. The N, P, K levels (120, 25, 50) are within acceptable ranges for papaya growth.""
+    },
+    {
+      ""crop"": ""chickpea"",
+      ""reason"": ""Chickpea grows well in warm climates with moderate rainfall and well-drained soils. The pH of 6.3 is within the optimal range for chickpea (pH 6.0-7.5). The high humidity (94.8%) and moderate rainfall (21.8 mm) support chickpea cultivation. The N, P, K levels (120, 25, 50) are suitable for chickpea's nutrient requirements.""
+    }
+  ],
+  ""limitations"": ""The rainfall measurement period is not specified, so the value (21.84869328) may represent a different time frame than typical agricultural practices. The N, P, K units are not provided, so the values (120, 25, 50) cannot be directly compared to standard nutrient thresholds. The temperature and humidity values are given but their implications for crop suitability are not fully quantified without context.""
+  }",

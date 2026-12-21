@@ -1,0 +1,24 @@
+AGRICULTURE DATASET SPLIT MANIFEST
+==================================================
+Dataset: crop_fertilizer_recommendation_dataset.csv
+Total records: 2200
+Random state: 42
+Split ratio: 70/15/15
+Stratification: crop label
+
+CROP TASK:
+Inputs: N, P, K, temperature, humidity, ph, rainfall
+Target: label
+
+FERTILIZER TASK:
+Inputs: crop label, N, P, K, temperature, humidity, ph, rainfall
+Target: fertilizer
+
+The same source-row partitions are used for both tasks.
+N_status, P_status and K_status are excluded from inputs.
+Test records must not be used for training or prompt optimisation.
+
+ROW COUNTS:
+train: 1540
+validation: 330
+test: 330

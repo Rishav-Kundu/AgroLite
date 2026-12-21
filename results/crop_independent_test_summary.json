@@ -1,0 +1,29 @@
+{
+    "evaluation": "Independent crop test",
+    "test_examples": 330,
+    "test_set_used_for_training": false,
+    "test_set_used_for_validation": false,
+    "baseline": {
+        "model": "Original Qwen3-4B-Base",
+        "total_examples": 330,
+        "correct_predictions": 0,
+        "incorrect_predictions": 330,
+        "parseable_predictions": 14,
+        "unparseable_predictions": 316,
+        "test_accuracy_percent": 0.0,
+        "parse_rate_percent": 4.24,
+        "prediction_file": "results\\crop_base_test_predictions.csv"
+    },
+    "fine_tuned": {
+        "model": "Qwen3-4B + Fine-tuned LoRA",
+        "total_examples": 330,
+        "correct_predictions": 107,
+        "incorrect_predictions": 223,
+        "parseable_predictions": 257,
+        "unparseable_predictions": 73,
+        "test_accuracy_percent": 32.42,
+        "parse_rate_percent": 77.88,
+        "prediction_file": "results\\crop_finetuned_test_predictions.csv"
+    },
+    "accuracy_improvement_percentage_points": 32.42
+}
